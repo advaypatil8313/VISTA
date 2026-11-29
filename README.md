@@ -1,8 +1,14 @@
 # VISTA — Intelligent Visual Perception System
 
-VISTA is a local computer vision MVP for reviewing webcam feeds and recorded video. It tracks detected objects, reports restricted-zone transitions, and counts crossings in both directions. A Streamlit dashboard brings the live view, event history, and benchmark reports together.
+VISTA is a real-time, GPU-accelerated computer vision system designed for object detection, multi-object tracking, spatial reasoning, and intelligent visual monitoring.
 
-Ultralytics supplies pretrained **YOLO11n** detection and **ByteTrack** association. VISTA implements the spatial rules, event deduplication and logging, benchmark harness, and dashboard session management. The stack includes Python, OpenCV, NumPy, PyTorch, ONNX Runtime, and Streamlit.
+The system combines pretrained deep learning models with custom spatial algorithms to detect restricted-zone violations, analyse object movements, perform directional counting, and generate automated event logs.
+
+VISTA supports PyTorch and ONNX Runtime inference with NVIDIA CUDA acceleration, alongside an integrated dashboard for live monitoring, performance analytics, event history, and inference benchmarking.
+
+**Technology Stack:** Python, OpenCV, NumPy, YOLO11n, ByteTrack, PyTorch, CUDA, ONNX Runtime, and Streamlit.
+
+---
 
 ## Architecture
 
