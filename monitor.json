@@ -1,0 +1,23 @@
+{
+  "classes": [],
+  "zone_method": "box_center",
+  "line_anchor": "box_center",
+  "show_anchors": false,
+  "mirror_webcam": true,
+  "boundary_tolerance": 0.01,
+  "stale_frames": 30,
+  "zones": [
+    {
+      "name": "Restricted area",
+      "enabled": true,
+      "points": [[0.55, 0.35], [0.92, 0.35], [0.92, 0.95], [0.55, 0.95]]
+    }
+  ],
+  "lines": [
+    {
+      "name": "Center line",
+      "enabled": true,
+      "points": [[0.5, 0.95], [0.5, 0.25]]
+    }
+  ]
+}

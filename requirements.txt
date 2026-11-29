@@ -1,0 +1,12 @@
+numpy==2.4.6
+opencv-python==5.1.0.95
+# For CUDA 12.6, install this Torch pair from https://download.pytorch.org/whl/cu126 first.
+torch==2.12.1
+torchvision==0.27.1
+ultralytics==8.4.220
+lap==0.5.14
+onnx==1.20.1
+# This wheel provides both CPU and CUDA providers. Install only one Runtime distribution.
+onnxruntime-gpu==1.23.2
+psutil==7.2.2
+streamlit==1.67.0

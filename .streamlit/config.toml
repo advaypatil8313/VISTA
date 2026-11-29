@@ -1,0 +1,22 @@
+[server]
+address = "127.0.0.1"
+headless = true
+maxUploadSize = 200
+
+[browser]
+gatherUsageStats = false
+
+[runner]
+# Preview fragments run several times per second. Let Python schedule garbage collection.
+postScriptGC = false
+
+[theme]
+base = "dark"
+primaryColor = "#6694d9"
+backgroundColor = "#151920"
+secondaryBackgroundColor = "#1d2531"
+textColor = "#e8edf5"
+borderColor = "#2d3948"
+showWidgetBorder = true
+baseRadius = "0.3rem"
+font = "sans-serif"

@@ -1,0 +1,23 @@
+{
+  "classes": ["person"],
+  "zone_method": "bottom_center",
+  "line_anchor": "bottom_center",
+  "show_anchors": false,
+  "mirror_webcam": false,
+  "boundary_tolerance": 0.01,
+  "stale_frames": 30,
+  "zones": [
+    {
+      "name": "Restricted area",
+      "enabled": true,
+      "points": [[0.55, 0.35], [0.92, 0.35], [0.92, 0.95], [0.55, 0.95]]
+    }
+  ],
+  "lines": [
+    {
+      "name": "Center line",
+      "enabled": true,
+      "points": [[0.5, 0.95], [0.5, 0.25]]
+    }
+  ]
+}

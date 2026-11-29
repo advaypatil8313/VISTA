@@ -1,0 +1,59 @@
+# Python caches, packaging, and coverage
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments and local secrets
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.aws/
+*.pem
+*.key
+*.pfx
+
+# Model weights and exports
+*.pt
+*.pth
+*.onnx
+*.onnx.data
+*.engine
+*.safetensors
+models/weights/
+
+# Local media, logs, and pipeline outputs
+data/raw/
+data/processed/
+outputs/
+runs/
+logs/
+uploads/
+tmp/
+*.tmp
+*.temp
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.m4v
+*.webm
+*.log
+
+# Editor and OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
