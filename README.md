@@ -1,4 +1,4 @@
-# VISTA — Intelligent Visual Perception System
+VISTA - Intelligent Visual Perception System
 
 VISTA is a real-time, GPU-accelerated computer vision system designed for object detection, multi-object tracking, spatial reasoning, and intelligent visual monitoring.
 
