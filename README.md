@@ -120,8 +120,8 @@ Model timing covers synchronized forward inference with resident tensors. Detect
 .\.venv\Scripts\python.exe -m pip check
 ```
 
-VISTA is a monitoring prototype. Detection depends on visible image content and model confidence. ByteTrack can assign a new ID after tracking loss. ONNX supports detection. The dashboard uses one capture per server process. The recorded benchmark tests compare backend predictions on the same input, while evaluation on natural footage remains open. See the [post-MVP backlog](ARCHITECTURE.md#post-mvp-backlog).
+Detection depends on visible image content and model confidence. ByteTrack can assign a new ID after tracking loss. ONNX supports detection. The dashboard uses one capture per server process. The recorded benchmark tests compare backend predictions on the same input, while evaluation on natural footage remains open. See the [future improvements](ARCHITECTURE.md#post-mvp-backlog).
 
 ## Licensing
 
-Ultralytics publishes its package and YOLO11 weights under AGPL-3.0 and offers a separate Enterprise license. Review its terms for the intended distribution or deployment before publishing. ByteTrack’s upstream implementation is MIT-licensed. The VISTA repository has no project license assigned. See [dependency notes](ARCHITECTURE.md#third-party-licensing). [Ultralytics licensing](https://www.ultralytics.com/license) · [ByteTrack license](https://github.com/FoundationVision/ByteTrack/blob/main/LICENSE)
+VISTA is licensed under [GNU AGPL-3.0](LICENSE). Ultralytics publishes its package and YOLO11 weights under AGPL-3.0 and offers a separate Enterprise license. Review its terms for the intended distribution or deployment. ByteTrack’s upstream implementation is MIT-licensed. See [dependency notes](ARCHITECTURE.md#third-party-licensing). [Ultralytics licensing](https://www.ultralytics.com/license) · [ByteTrack license](https://github.com/FoundationVision/ByteTrack/blob/main/LICENSE)
